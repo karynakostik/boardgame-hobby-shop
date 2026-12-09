@@ -1,0 +1,16 @@
+.rowTwoCols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 600px) {
+  .rowTwoCols {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hintText {
+  color: #64748b;
+  font-size: 12px;
+}

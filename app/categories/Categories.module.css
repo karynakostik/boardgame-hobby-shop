@@ -1,0 +1,41 @@
+.page {
+  min-height: 100vh;
+  background-color: #fffaf5;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.filterCard {
+  margin-bottom: 24px;
+  border-color: #fed7aa;
+}
+
+.tableCard {
+  border-color: #fed7aa;
+}

@@ -1,0 +1,153 @@
+{
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Стратегічні настільні ігри",
+      "type": "game",
+      "description": "Глибоке планування, ресурси, контроль територій та тактичні рішення."
+    },
+    {
+      "id": "cat-2",
+      "name": "Паті-гейми та компанії",
+      "type": "game",
+      "description": "Динамічні ігри для великої компанії, гумор, швидкі раунди та спілкування."
+    },
+    {
+      "id": "cat-3",
+      "name": "3D-конструктори та пазли",
+      "type": "hobby",
+      "description": "Дерев'яні й механічні моделі, головоломки та набори для вдумливого складання."
+    },
+    {
+      "id": "cat-4",
+      "name": "Мініатюри та хобі-аксесуари",
+      "type": "hobby",
+      "description": "Фігурки, дайси, протектори для карт та інструменти для творчого дозвілля."
+    },
+    {
+      "id": "cat-5",
+      "name": "Ігри для двох",
+      "type": "game",
+      "description": "Компактні ігри для пар і друзів: кооператив, дуелі та швидкі партії."
+    }
+  ],
+  "products": [
+  {
+    "id": "prod-1",
+    "title": "Монополія",
+    "categoryId": "cat-1",
+    "itemType": "game",
+    "price": 1100,
+    "playersOrLevel": "2–6 гравців",
+    "timeOrPieces": "60–180 хв",
+    "age": "8+",
+    "inStock": true,
+    "image": "/images/1.jpg",
+    "description": "Легендарна економічна гра про купівлю нерухомості, оренду та банкрутство суперників."
+  },
+  {
+    "id": "prod-2",
+    "title": "Шахи класичні",
+    "categoryId": "cat-1",
+    "itemType": "game",
+    "price": 650,
+    "playersOrLevel": "2 гравці",
+    "timeOrPieces": "30–90 хв",
+    "age": "6+",
+    "inStock": true,
+    "image": "/images/2.jpg",
+    "description": "Класична стратегічна гра на 64 клітинках: дерев'яні фігури та складна дошка."
+  },
+  {
+    "id": "prod-3",
+    "title": "",
+    "categoryId": "cat-5",
+    "itemType": "game",
+    "price": 640,
+    "playersOrLevel": "2 гравці",
+    "timeOrPieces": "15–30 хв",
+    "age": "11+",
+    "inStock": true,
+    "image": "/images/3.jpg",
+    "description": "Кооперативна гра для пар: по черзі підказуйте одне одному слова, щоб знайти всіх агентів на столі."
+  },
+  {
+    "id": "prod-4",
+    "title": "Елліас",
+    "categoryId": "cat-2",
+    "itemType": "game",
+    "price": 446,
+    "playersOrLevel": "4–12 гравців",
+    "timeOrPieces": "30–45 хв",
+    "age": "12+",
+    "inStock": true,
+    "image": "/images/4.jpg",
+    "description": "Весела гра на пояснення слів у командах із додатковими завданнями для компанії."
+  },
+  {
+    "id": "prod-5",
+    "title": "Мафія",
+    "categoryId": "cat-2",
+    "itemType": "game",
+    "price": 80,
+    "playersOrLevel": "6–15 гравців",
+    "timeOrPieces": "20–40 хв",
+    "age": "12+",
+    "inStock": true,
+    "image": "/images/5.jpg",
+    "description": "Психологічна гра про викриття мафії серед мирних жителів: блеф, дедукція та емоції."
+  },
+  {
+    "id": "prod-6",
+    "title": "Dixit",
+    "categoryId": "cat-2",
+    "itemType": "game",
+    "price": 1250,
+    "playersOrLevel": "3–6 гравців",
+    "timeOrPieces": "30 хв",
+    "age": "8+",
+    "inStock": false,
+    "image": "/images/6.jpg",
+    "description": "Асоціативна гра з казковими ілюстраціями: придумайте підказку, яку зрозуміють не всі."
+  },
+  {
+    "id": "prod-7",
+    "title": "Конструктор LEGO® Classic Набір середнього розміру (10696)",
+    "categoryId": "cat-3",
+    "itemType": "hobby",
+    "price": 1479,
+    "playersOrLevel": "Базова",
+    "timeOrPieces": "484 деталей",
+    "age": "4+",
+    "inStock": true,
+    "image": "/images/7.jpg",
+    "description": "Класичний набір різнокольорових цеглинок LEGO для вільного будівництва: транспорт, будинки та фантазійні моделі."
+  },
+  {
+    "id": "prod-8",
+    "title": "Пазл Амстердам вночі 1000 елементів CherryPazzi",
+    "categoryId": "cat-3",
+    "itemType": "hobby",
+    "price": 500,
+    "playersOrLevel": "Середня",
+    "timeOrPieces": "1000 елементів",
+    "age": "10+",
+    "inStock": true,
+    "image": "/images/8.jpg",
+    "description": "Картонний пазл високої якості з яскравим нічним міським пейзажем для спокійного вечора."
+  },
+  {
+    "id": "prod-9",
+    "title": "Акрилові фарби, набір 12x10 мл., ROSA Graffiti",
+    "categoryId": "cat-4",
+    "itemType": "hobby",
+    "price": 175,
+    "playersOrLevel": "Початкова",
+    "timeOrPieces": "12 фарб",
+    "age": "12+",
+    "inStock": true,
+    "image": "/images/9.jpg",
+    "description": "Цими фарбами можете створити картину в студії та вдома, розмалювати дерев'яні чи гіпсові фігурки, створити колаж чи навіть розфарбувати камінці."
+  }
+  ]
+}

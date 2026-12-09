@@ -1,0 +1,110 @@
+.page {
+  min-height: 100vh;
+  background-color: #fffaf5;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.filterCard {
+  margin-bottom: 26px;
+  border-color: #fed7aa;
+}
+
+.card {
+  height: 100%;
+  border-color: #fed7aa;
+  display: flex;
+  flex-direction: column;
+}
+
+.card :global(.ant-card-body) {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.desc {
+  font-size: 13px;
+  color: #64748b;
+  margin: 10px 0 14px;
+  flex: 1;
+}
+
+.tagsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.categoryText {
+  font-size: 12px;
+  font-weight: 600;
+  color: #ea580c;
+  margin-bottom: 6px;
+}
+
+.productTitle {
+  display: block;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+
+.productTitle:hover {
+  color: #ea580c;
+}
+
+.infoLine {
+  font-size: 13px;
+  color: #475569;
+  margin-bottom: 4px;
+}
+
+.footerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid #ffedd5;
+  margin-bottom: 12px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ea580c;
+}
+
+.actionsRow {
+  display: flex;
+  gap: 8px;
+}
